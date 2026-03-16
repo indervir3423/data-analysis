@@ -1,2 +1,2 @@
 # data-analysis
-Excel, Power BI, Tableau
+Power BI
